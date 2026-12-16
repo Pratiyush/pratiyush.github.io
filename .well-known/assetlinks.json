@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pratiyush.einfachdeutsch",
+      "sha256_cert_fingerprints": [
+        "40:C7:9F:B1:1D:D3:D7:C9:E7:B2:CE:B6:06:22:72:F9:9A:44:2A:61:F7:CA:B8:0D:53:74:51:29:E1:86:AB:51",
+        "27:B1:4A:C8:D5:69:C9:8B:55:2E:1D:3E:4C:AC:E2:83:E8:94:FA:DE:88:0A:F5:7E:5C:EE:3B:13:C3:35:49:56",
+        "3E:37:64:71:6A:8D:3F:AC:BF:02:BE:27:69:08:96:67:35:E7:11:74:F4:65:3C:D7:36:6F:FD:C8:97:8B:D4:76"
+      ]
+    }
+  }
+]
